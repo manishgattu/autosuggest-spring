@@ -11,7 +11,7 @@ h1 {
     border-color: rgb(0, 0, 0);
     padding: 20px;
     text-align: center;
-    background-color: rgb(255, 255, 255);
+    background-color: #f9ffc1;
 }
 
 .navbar a {
@@ -32,9 +32,10 @@ h1 {
     margin-top: 70px;
     margin-left: auto;
     margin-right: auto;
-    background-color: rgb(255, 255, 255);
+    background-color: rgb(235, 255, 255);
     overflow: hidden;   
     box-shadow: rgba(0, 71, 153, 0.3) 0px 0px 0px 3px;
+    padding-bottom: 10px;
 }
 .card img{
     width: 100%;
